@@ -63,7 +63,7 @@ const FollowUps = () => {
       {/* Upcoming Section */}
       <div>
         <h2 className="text-lg font-semibold text-gray-900 mb-3 flex items-center gap-2">
-          <Calendar className="h-5 w-5 text-indigo-800" />
+          <Calendar className="h-5 w-5 text-blue-800" />
           Upcoming ({upcomingFollowUps.length})
         </h2>
 
@@ -88,8 +88,8 @@ const FollowUps = () => {
                 className="flex items-center justify-between p-4 bg-white border border-gray-200 rounded-lg hover:shadow-md transition-shadow"
               >
                 <div className="flex items-center gap-4">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-indigo-50">
-                    <Calendar className="h-5 w-5 text-indigo-800" />
+                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-50">
+                    <Calendar className="h-5 w-5 text-blue-800" />
                   </div>
                   <div>
                     <div className="font-medium text-gray-900">{app.platformName}</div>

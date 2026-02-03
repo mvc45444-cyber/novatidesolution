@@ -15,13 +15,13 @@ const WebsiteCard = ({ website, onEdit, onDelete }) => {
     <div className="bg-white rounded-lg border border-gray-200 p-5 hover:shadow-md transition-shadow">
       <div className="flex items-start justify-between">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-50">
-            <Globe className="h-5 w-5 text-indigo-800" />
+          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-50">
+            <Globe className="h-5 w-5 text-blue-800" />
           </div>
           <div>
             <Link
               to={`/websites/${website.id}`}
-              className="font-semibold text-gray-900 hover:text-indigo-800"
+              className="font-semibold text-gray-900 hover:text-blue-800"
             >
               {website.websiteName}
             </Link>
@@ -29,7 +29,7 @@ const WebsiteCard = ({ website, onEdit, onDelete }) => {
               href={website.websiteUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1 text-sm text-gray-500 hover:text-indigo-800"
+              className="flex items-center gap-1 text-sm text-gray-500 hover:text-blue-800"
             >
               {website.websiteUrl}
               <ExternalLink className="h-3 w-3" />

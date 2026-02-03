@@ -14,7 +14,7 @@ const RecentApplications = ({ applications }) => {
         <h3 className="text-lg font-semibold text-gray-900">Recent Applications</h3>
         <Link
           to="/websites"
-          className="text-sm text-indigo-800 hover:text-indigo-900 flex items-center gap-1"
+          className="text-sm text-blue-800 hover:text-blue-900 flex items-center gap-1"
         >
           View all
           <ArrowRight className="h-4 w-4" />

@@ -66,7 +66,7 @@ const WebsiteList = () => {
             placeholder="Search websites..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="w-full max-w-md rounded-lg border border-gray-300 pl-10 pr-4 py-2 text-sm focus:border-indigo-600 focus:outline-none focus:ring-1 focus:ring-indigo-600"
+            className="w-full max-w-md rounded-lg border border-gray-300 pl-10 pr-4 py-2 text-sm focus:border-blue-600 focus:outline-none focus:ring-1 focus:ring-blue-600"
           />
         </div>
       </div>

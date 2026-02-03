@@ -6,9 +6,9 @@ const StatsCards = ({ stats }) => {
       title: 'Total Applications',
       value: stats.total,
       icon: FileText,
-      color: 'indigo',
-      bgColor: 'bg-indigo-50',
-      iconColor: 'text-indigo-800',
+      color: 'blue',
+      bgColor: 'bg-blue-50',
+      iconColor: 'text-blue-800',
     },
     {
       title: 'Approved',
